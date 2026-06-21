@@ -1,0 +1,51 @@
+<!-- Experience / Welcome Section -->
+<section class="section experience" id="experience">
+  <div class="container">
+    <div class="experience-grid">
+      <div class="experience-content reveal-left">
+        <span class="experience-label">Welcome</span>
+        <h2>Experience Unmatched Comfort</h2>
+        <p>
+          Nestled in the heart of Palani, <strong><%= hotel.name %></strong> offers a serene retreat 
+          just minutes from the revered Arulmigu Dhandayuthapani Swamy Temple. 
+          Whether you're on a spiritual pilgrimage or a family getaway, our warm hospitality 
+          and modern comforts make every stay memorable.
+        </p>
+
+        <div class="experience-stats stagger-children">
+          <div class="stat-item reveal">
+            <div class="stat-number">
+              <span data-count="<%= hotel.totalRooms %>" data-suffix="+">0</span><span>+</span>
+            </div>
+            <div class="stat-label">Rooms</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number">
+              <span data-count="5" data-suffix=" MIN">0</span><span> MIN</span>
+            </div>
+            <div class="stat-label">To Temple</div>
+          </div>
+          <div class="stat-item reveal">
+            <div class="stat-number">
+              <span data-count="<%= hotel.rating %>" data-suffix="★">0</span><span>★</span>
+            </div>
+            <div class="stat-label">Guest Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="experience-image reveal-right">
+        <img src="/images/room-deluxe.png" alt="Deluxe Room Interior at <%= hotel.name %>" loading="lazy">
+        <div class="temple-card">
+          <div class="temple-card-icon">
+            <i data-lucide="mountain"></i>
+          </div>
+          <div class="temple-card-text">
+            <h4>Near Palani Murugan Temple</h4>
+            <p>Just 5 minutes drive to the sacred hilltop shrine</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="<%= hotel.name %> — <%= hotel.tagline %>. A 3-star hotel in Palani, Tamil Nadu near the famous Murugan Temple. Book your comfortable stay today.">
+  <meta name="keywords" content="Hotel Sownthariyam, Palani hotel, Palani Murugan Temple stay, budget hotel Palani, Tamil Nadu hotels">
+  <meta name="author" content="<%= hotel.name %>">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="<%= hotel.name %> — <%= hotel.tagline %>">
+  <meta property="og:description" content="<%= hotel.subtitle %>">
+  <meta property="og:image" content="/images/hero-exterior.png">
+  <meta property="og:type" content="website">
+
+  <title><%= hotel.name %> | <%= hotel.tagline %></title>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/css/style.css">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+</head>
+<body>
+  
+  <%- include('partials/header') %>
+  
+  <main>
+    <%- include('partials/hero') %>
+    <%- include('partials/experience') %>
+    <%- include('partials/rooms') %>
+    <%- include('partials/amenities') %>
+    <%- include('partials/gallery') %>
+    <%- include('partials/testimonials') %>
+    <%- include('partials/contact') %>
+  </main>
+
+  <%- include('partials/footer') %>
+
+  <!-- Main Script -->
+  <script src="/js/main.js"></script>
+  
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

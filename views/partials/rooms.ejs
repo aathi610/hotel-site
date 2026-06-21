@@ -1,0 +1,47 @@
+<!-- Rooms Section -->
+<section class="section section--alt" id="rooms">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Accommodation</span>
+      <h2>Elegantly Curated Rooms</h2>
+      <p>Choose from our thoughtfully designed rooms, each crafted to offer the perfect blend of comfort and elegance for your stay in Palani.</p>
+    </div>
+
+    <div class="rooms-grid stagger-children">
+      <% hotel.rooms.forEach((room) => { %>
+        <div class="room-card reveal">
+          <div class="room-card-image">
+            <img src="<%= room.image %>" alt="<%= room.name %> at <%= hotel.name %>" loading="lazy">
+            <div class="room-card-price">₹<%= room.price.toLocaleString('en-IN') %> <span>/night</span></div>
+          </div>
+          <div class="room-card-body">
+            <h3><%= room.name %></h3>
+            <p><%= room.description %></p>
+            
+            <div class="room-meta">
+              <div class="room-meta-item">
+                <i data-lucide="maximize-2"></i>
+                <span><%= room.size %></span>
+              </div>
+              <div class="room-meta-item">
+                <i data-lucide="users"></i>
+                <span>Up to <%= room.guests %> guests</span>
+              </div>
+            </div>
+
+            <div class="room-amenities">
+              <% room.amenities.forEach((amenity) => { %>
+                <span class="room-amenity-tag"><%= amenity %></span>
+              <% }); %>
+            </div>
+
+            <div class="room-card-footer">
+              <a href="#contact" class="btn btn--primary btn--sm">Book Now</a>
+              <a href="#contact" class="btn btn--outline btn--sm">View Details</a>
+            </div>
+          </div>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>

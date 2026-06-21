@@ -1,0 +1,75 @@
+<!-- Contact & Location Section -->
+<section class="section section--alt" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info reveal-left">
+        <span class="experience-label">Get in Touch</span>
+        <h2>Find Us in Palani</h2>
+        <p>
+          Conveniently located opposite Valluvar Theatre on Railway Feeder Road, 
+          we're just a short drive from the Palani Murugan Temple and all major landmarks.
+        </p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="phone"></i>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <p><%= hotel.phone %></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="mail"></i>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p><%= hotel.email %></p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">
+              <i data-lucide="map-pin"></i>
+            </div>
+            <div>
+              <h4>Address</h4>
+              <p><%= hotel.address %></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="nearby-section">
+          <h3>Nearby Attractions</h3>
+          <div class="nearby-list">
+            <% hotel.nearby.forEach((place) => { %>
+              <div class="nearby-item">
+                <div class="nearby-item-left">
+                  <i data-lucide="navigation"></i>
+                  <span><%= place.name %></span>
+                </div>
+                <div class="nearby-item-right">
+                  <span><%= place.distance %></span>
+                  <span><%= place.time %></span>
+                </div>
+              </div>
+            <% }); %>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-map reveal-right">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3920.2!2d<%= hotel.mapCoords.lng %>!3d<%= hotel.mapCoords.lat %>!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba9de7d5c6b9005%3A0x1b42a3c2d00d8b22!2sHotel%20Sownthariyam!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Hotel Sownthariyam Location on Google Maps">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>

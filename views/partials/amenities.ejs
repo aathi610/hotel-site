@@ -1,0 +1,22 @@
+<!-- Amenities Section -->
+<section class="section" id="amenities">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Facilities</span>
+      <h2>Amenities Beyond Expectations</h2>
+      <p>From complimentary WiFi to our multi-cuisine restaurant, we've thought of everything to make your stay comfortable and convenient.</p>
+    </div>
+
+    <div class="amenities-grid stagger-children">
+      <% hotel.amenities.forEach((amenity) => { %>
+        <div class="amenity-card reveal">
+          <div class="amenity-icon">
+            <i data-lucide="<%= amenity.icon %>"></i>
+          </div>
+          <h4><%= amenity.title %></h4>
+          <p><%= amenity.description %></p>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>

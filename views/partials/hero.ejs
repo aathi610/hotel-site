@@ -1,0 +1,34 @@
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="/images/hero-exterior.png" alt="<%= hotel.name %> — Exterior View" loading="eager">
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+    <div class="hero-badge">
+      <i data-lucide="map-pin"></i>
+      Palani, Tamil Nadu
+    </div>
+    <h1>
+      <%= hotel.tagline.split(' ').slice(0, -3).join(' ') %> <br>
+      <span><%= hotel.tagline.split(' ').slice(-3).join(' ') %></span>
+    </h1>
+    <p class="hero-subtitle"><%= hotel.subtitle %></p>
+    <div class="hero-ctas">
+      <a href="#rooms" class="btn btn--primary">
+        <i data-lucide="bed-double"></i>
+        Explore Rooms
+      </a>
+      <a href="#contact" class="btn btn--outline" style="color: #fff; border-color: rgba(255,255,255,0.4);">
+        <i data-lucide="phone"></i>
+        Contact Us
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>

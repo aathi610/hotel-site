@@ -1,0 +1,27 @@
+<!-- Gallery Section -->
+<section class="section section--alt" id="gallery">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Gallery</span>
+      <h2>A Glimpse of Sownthariyam</h2>
+      <p>Take a visual tour of our hotel — from our welcoming lobby to our elegantly furnished rooms and vibrant restaurant.</p>
+    </div>
+
+    <div class="gallery-grid reveal-scale">
+      <% hotel.gallery.forEach((item) => { %>
+        <div class="gallery-item">
+          <img src="<%= item.src %>" alt="<%= item.alt %>" loading="lazy">
+          <span class="gallery-item-label"><%= item.alt %></span>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-close" aria-label="Close gallery">
+    <i data-lucide="x"></i>
+  </div>
+  <img id="lightbox-img" src="" alt="Gallery fullscreen view">
+</div>

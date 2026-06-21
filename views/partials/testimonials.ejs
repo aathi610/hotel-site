@@ -1,0 +1,33 @@
+<!-- Testimonials Section -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Reviews</span>
+      <h2>What Our Guests Say</h2>
+      <p>Don't just take our word for it — hear from the pilgrims and travelers who've made Sownthariyam their home away from home.</p>
+    </div>
+
+    <div class="testimonials-grid stagger-children">
+      <% hotel.testimonials.forEach((review) => { %>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">
+            <% for (let i = 0; i < review.rating; i++) { %>
+              <i data-lucide="star"></i>
+            <% } %>
+            <% for (let i = review.rating; i < 5; i++) { %>
+              <i data-lucide="star" style="opacity: 0.3;"></i>
+            <% } %>
+          </div>
+          <p class="testimonial-text">"<%= review.text %>"</p>
+          <div class="testimonial-author">
+            <img src="<%= review.avatar %>" alt="<%= review.name %>" class="testimonial-avatar" loading="lazy">
+            <div class="testimonial-info">
+              <h4><%= review.name %></h4>
+              <p><%= review.origin %></p>
+            </div>
+          </div>
+        </div>
+      <% }); %>
+    </div>
+  </div>
+</section>
